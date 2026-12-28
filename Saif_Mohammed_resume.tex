@@ -1,0 +1,135 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{0,51,153}
+\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=linkblue}
+\geometry{margin=0.3in}
+\setlist[itemize]{noitemsep, topsep=0pt}
+\renewcommand{\baselinestretch}{1}
+\urlstyle{fancy}
+
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge \textbf{Saif Mohammed}} \\[0.2cm]
+    {\large Systems and Biomedical Engineering Student} \\[0.2cm]
+    Cairo, Egypt $|$ +20 111 431 3677 $|$ 
+    \href{mailto:ssaifmohammed04@gmail.com}{ssaifmohammed04@gmail.com} $|$ 
+    \href{https://linkedin.com/in/saif-mohammed-ali}{linkedin.com/in/saif-mohammed-ali} $|$  
+    \href{https://github.com/SaifMohammed22}{github.com/SaifMohammed22} $|$ 
+    \href{https://saifmohammed22.github.io}{saifmohammed22.github.io}
+\end{center}
+
+%-----------SUMMARY-----------
+% \section*{Summary}
+% \small{
+% Systems and Biomedical Engineering undergraduate at Cairo University (B.Sc. expected July 2027) seeking a research-focused master's in machine learning. Interested in vision, self-supervised learning, and world models, with a focus on making them trustworthy: uncertainty quantification with conformal prediction, robustness to distribution shift, and data-efficient training. Worked on conformalizing medical world models at RiSH; previously built a longitudinal MS lesion tracking pipeline for multi-timepoint MRI; graduation project uses V-JEPA~2.1 surprise to curate Ego4D for sample-efficient world-model training.
+% }
+
+% Education
+\section*{Education}
+\textbf{Cairo University – Faculty of Engineering} \hfill \textit{Expected Graduation: July 2027} \\
+\textit{B.Sc. in Systems and Biomedical Engineering} \\
+\textit{Relevant Coursework: Deep Learning, Introduction to Robotics, Linear Algebra, Multivariate Calculus, Probability and Statistics, Object-Oriented Programming, Data Structures and Algorithms}
+
+%Experience
+\section*{Experience}
+\begin{itemize}
+
+    \item \textbf{Undergraduate Researcher, Rising Scholars Hub (RiSH)} \hfill \textit{April 2026 – Present} \\
+    Advised by \textbf{\href{https://www.jfayyad.com/}{Dr. Jamil Fayyad}}
+    \begin{itemize}
+        \item Worked on conformalizing medical world models, adding statistically guaranteed uncertainty estimates to make their predictions more trustworthy.
+        \item Designed and ran the initial distribution-shift experiments on CheXWorld, applying conformal prediction across two out-of-distribution pediatric chest X-ray datasets.
+    \end{itemize}
+
+    \item \textbf{Undergraduate Research Assistant, Cairo University} \href{https://github.com/SaifMohammed22/Lesion-Tracking.git}{GitHub} \hfill \textit{December 2025 – April 2026} \\
+    Advised by \textbf{\href{https://www.linkedin.com/in/meenamakary}{Dr. Meena M. Makary}}
+    \begin{itemize}
+        \item Developed a longitudinal Multiple Sclerosis lesion tracking and labeling system for multi-timepoint MRI data.
+        \item Implemented medical image processing and registration pipelines using NumPy, SciPy, ANTsPy and NiBabel.
+    \end{itemize}
+    
+    \item \textbf{AI Developer Intern, Siemens DISW} \hfill \textit{July 2025 – August 2025}
+    \begin{itemize}
+        \item Designed and implemented an LLM-powered feature for an internal engineering tool using existing LLM APIs and Retrieval-Augmented Generation (RAG) systems.
+        \item Built structured prompt pipelines to improve response relevance and reliability.
+    \end{itemize}
+
+\end{itemize}
+
+% Projects
+\section*{Projects}
+
+\noindent\textbf{EgoCuration} \textit{(Graduation Project, Ongoing)}
+\href{https://github.com/Silicosphere/Ego-Curation.git}{GitHub} 
+$|$ \emph{Deep Learning, Video dataset, Egocentric dataset, World Models} \\
+Advised by \textbf{Dr. Asem A. Abdelaziz} and \textbf{\href{https://bkhmsi.github.io/}{Badr AlKhamissi}}
+\begin{itemize}
+    \item Building a pipeline to curate an egocentric video dataset (Ego4D) by extracting the most surprising segments, reducing dataset size for training a sample-efficient video world model with improved physics intuition.
+    \item Using state-of-the-art video world models (V-JEPA 2.1) as a baseline for the surprise metric calculation.
+\end{itemize}
+
+\noindent\textbf{LabeLess} \textit{(Team Project)}
+\href{https://github.com/SaifMohammed22/LabeLess}{GitHub} 
+$|$ \emph{Self-Supervised Learning, Vision Transformers, Masked Autoencoders}
+\begin{itemize}
+    \item Pretrained a ViT-Tiny Masked Autoencoder for 800 epochs on unlabeled CIFAR-10, then compared it with random initialization under linear probing and fine-tuning at 1\%, 10\% and 100\% labels (36 runs, 3 seeds).
+    \item With 1\% of labels (450 images), MAE fine-tuning reached 64.5\% top-1 vs.\ 32.6\% from scratch, matching a from-scratch model trained on $\sim$30\% of labels; 91.8\% with all labels.
+\end{itemize}
+
+\noindent\textbf{RobustNet}
+\href{https://github.com/SaifMohammed22/RobustNet.git}{GitHub} 
+$|$ \emph{Deep Learning, CNN, Conformal Prediction, Robust AI}
+\begin{itemize}
+    \item Trained a ResNet32 network from scratch for 186 epochs, reproducing the original paper test error rate of 7.6\%.
+    \item Wrapped the classifier with split conformal prediction to output prediction sets with guaranteed coverage.
+\end{itemize}
+
+\noindent\textbf{Seq2Seq Model From Scratch} 
+\href{https://github.com/SaifMohammed22/seq2seq-model-implementation}{GitHub} 
+$|$ \emph{Deep Learning, Sequence Models, LSTM}
+\begin{itemize}
+    \item Implemented Sutskever et al.'s LSTM Seq2Seq for English-French translation (34,802 pairs); 38.3 BLEU at 173 sentences/s.
+\end{itemize}
+
+\noindent\textbf{Keras OpenVINO Contribution} \textit{(Merged, May 2025)}
+\href{https://github.com/keras-team/keras/pull/20982}{GitHub PR \#20982} 
+$|$ \emph{Open Source, Python, Keras, OpenVINO}
+\begin{itemize}
+    \item Implemented \texttt{numpy.dot} support in the Keras OpenVINO backend; PR reviewed and merged upstream.
+\end{itemize}
+
+% Skills
+\section*{Technical Skills}
+\begin{itemize}
+    \item \textbf{Programming:} Python, C, C++, Bash
+    \item \textbf{Machine Learning:} PyTorch, TensorFlow, Scikit-Learn
+    \item \textbf{Scientific Computing:} NumPy, SciPy, Pandas, Matplotlib, NiBabel
+    \item \textbf{Tools \& Deployment:} Git, GitHub, Linux, LaTeX, Docker, Flask, FastAPI, CI/CD
+\end{itemize}
+% Honors
+\section*{Honors \& Awards}
+\begin{itemize}
+    \item \textbf{4th Place - Undergraduate Engineering Mathematics Research Forum} \hfill \textit{Dec 2024} \\
+    \emph{Cairo University - Technical Center for Career Development}
+    \item \textbf{NASA Space Apps Cairo Local Winner \& Global Nominee} \hfill \textit{Oct 2024}
+\end{itemize}
+
+% Certificates
+\section*{Extracurricular}
+\begin{itemize}
+    \item \textbf{Head of AI Committee - IEEE EMBS CUSB} \hfill \textit{Nov 2025 – Oct 2026}
+    \item \textbf{Autonomous Team Member - Cairo University Racing Team (Formula Student)} \hfill \textit{Sep 2024 – Jul 2025}
+    \item \textbf{English Instructor - CUFE in English} \hfill \textit{Jul 2023 – Nov 2023}
+\end{itemize}
+\end{document}
